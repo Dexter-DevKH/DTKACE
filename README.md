@@ -87,14 +87,14 @@
 
 Add DTKACE Plus directly to your sideloading manager with one tap:
 
-* 📱 **[Add to SideStore](https://dexterdevkh.github.io/dexter-sources/?source=dtkace&r=sidestore)**
-* 🌸 **[Add to Feather](https://dexterdevkh.github.io/dexter-sources/?source=dtkace&r=feather)**
-* 🌿 **[Add to AltStore](https://dexterdevkh.github.io/dexter-sources/?source=dtkace&r=altstore)**
-* 💙 **[Add to LiveContainer](https://dexterdevkh.github.io/dexter-sources/?source=dtkace&r=livecontainer)**
+* 📱 **[Add to SideStore](https://dexter-devkh.github.io/dexter-sources/?source=dtkace&r=sidestore)**
+* 🌸 **[Add to Feather](https://dexter-devkh.github.io/dexter-sources/?source=dtkace&r=feather)**
+* 🌿 **[Add to AltStore](https://dexter-devkh.github.io/dexter-sources/?source=dtkace&r=altstore)**
+* 💙 **[Add to LiveContainer](https://dexter-devkh.github.io/dexter-sources/?source=dtkace&r=livecontainer)**
 
 **Manual Source URL:**
 ```text
-https://dexterdevkh.github.io/dexter-sources/dtkace.json
+https://dexter-devkh.github.io/dexter-sources/dtkace.json
 ```
 
 > [!NOTE]
